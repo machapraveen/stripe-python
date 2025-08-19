@@ -3,30 +3,36 @@
 <div align="center">
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-
-
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![Stripe](https://img.shields.io/badge/Stripe-008CDD?style=for-the-badge&logo=stripe&logoColor=white)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
 [![Stars](https://img.shields.io/github/stars/machapraveen/stripe-python?style=for-the-badge)](https://github.com/machapraveen/stripe-python/stargazers)
+[![Issues](https://img.shields.io/github/issues/machapraveen/stripe-python?style=for-the-badge)](https://github.com/machapraveen/stripe-python/issues)
 
 </div>
 
 ## 📖 Overview
 
-Stripe Python is a comprehensive implementation showcasing advanced techniques and modern development practices. This project demonstrates practical applications and provides hands-on experience with cutting-edge technologies.
+E-commerce payment integration examples with Stripe API and Django
+
+This project demonstrates practical implementation of advanced concepts and provides hands-on experience with modern technologies and best practices.
 
 ## ✨ Key Features
 
-- 🔥 **Professional Implementation**: Industry-standard coding practices and architecture
-- 🛠️ **Modern Tech Stack**: Utilizing the latest tools and frameworks
-- 📊 **Comprehensive Documentation**: Detailed guides and examples
-- 🧪 **Well-Tested**: Robust testing and quality assurance
-- 🚀 **Production Ready**: Optimized for performance and scalability
+- 🔥 **Payment processing**
+- 🔥 **Subscription management**
+- 🔥 **Django integration**
+- 🔥 **User accounts**
+- 🔥 **Product management**
 
 ## 🛠️ Technology Stack
 
 - **Python**
+- **Django**
+- **Stripe API**
+- **HTML**
+- **SQLite**
 
 ## 🚀 Quick Start
 
@@ -34,7 +40,8 @@ Stripe Python is a comprehensive implementation showcasing advanced techniques a
 
 - Python 3.8 or higher
 
-
+- Django (for Django projects)
+- Node.js and npm (for frontend components)
 
 ### Installation
 
@@ -46,8 +53,7 @@ Stripe Python is a comprehensive implementation showcasing advanced techniques a
 
 2. **Install dependencies**
    ```bash
-   pip install -e .
-   
+   pip install -r requirements.txt
    ```
 
 3. **Run the application**
@@ -60,37 +66,35 @@ Stripe Python is a comprehensive implementation showcasing advanced techniques a
 ```
 stripe-python/
 ├── README.md
-├── requirements.txt
-├── main.py
-├── index.html
 ├── manage.py
-├── admin.py
-├── apps.py
+├── main.py
+├── requirements.txt
 └── ...
 ```
 
 ## 🎯 Usage
 
-This project provides a comprehensive implementation that can be used for:
-
-- Learning and educational purposes
-- Professional development and production use
-- Research and experimentation
-- Integration with other systems
-
 ### Basic Usage
 
-```python
-# Example usage pattern
-# Specific implementation details available in the source code
-```
+This project provides comprehensive functionality for e-commerce payment integration examples with stripe api and django. 
+
+### Advanced Features
+
+The implementation includes advanced capabilities and optimizations for professional use cases.
 
 ## 📈 Performance
 
-- Optimized algorithms and data structures
-- Efficient memory usage
-- Scalable architecture
-- Fast execution times
+- Optimized for efficiency and scalability
+- Modern architecture patterns
+- Best practices implementation
+- Comprehensive error handling
+
+## 🧪 Testing
+
+Run tests to verify functionality:
+```bash
+python -m pytest tests/
+```
 
 ## 🤝 Contributing
 
